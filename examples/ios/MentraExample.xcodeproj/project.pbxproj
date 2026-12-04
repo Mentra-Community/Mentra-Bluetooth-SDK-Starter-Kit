@@ -427,7 +427,7 @@
 			repositoryURL = "https://github.com/Mentra-Community/mentra-bluetooth-sdk-ios.git";
 			requirement = {
 				kind = exactVersion;
-				version = 3.5.0-beta.1694;
+				version = 3.5.0-beta.1695;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
