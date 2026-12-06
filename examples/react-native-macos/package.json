@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@babel/runtime": "^7.25.0",
-    "@mentra/bluetooth-sdk": "3.6.0-dev.1707",
+    "@mentra/bluetooth-sdk": "3.6.0-dev.1723",
     "expo": "~55.0.24",
     "react": "19.2.0",
     "react-native": "0.83.6",
@@ -27,6 +27,6 @@
   },
   "patchedDependencies": {
     "expo-modules-core@55.0.25": "patches/expo-modules-core@55.0.25.patch",
-    "react-native-webview@13.16.0": "patches/react-native-webview@13.16.0.patch"
+    "react-native-webview@14.0.1": "patches/react-native-webview@14.0.1.patch"
   }
 }

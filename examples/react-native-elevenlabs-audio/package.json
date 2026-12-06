@@ -11,20 +11,19 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@mentra/bluetooth-sdk": "3.6.0-dev.1707",
-    "expo": "~55.0.24",
-    "expo-build-properties": "~55.0.14",
-    "expo-dev-client": "~55.0.34",
-    "react": "19.2.0",
-    "react-native": "0.83.6",
-    "react-native-safe-area-context": "~5.6.2"
+    "@mentra/bluetooth-sdk": "3.6.0-dev.1723",
+    "expo": "~58.1.1",
+    "expo-build-properties": "~58.0.12",
+    "expo-dev-client": "~58.0.22",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "react-native-safe-area-context": "~5.11.1"
   },
   "devDependencies": {
-    "@types/react": "^19.1.0",
-    "typescript": "~5.9.2"
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
   },
   "patchedDependencies": {
-    "expo-modules-core@55.0.25": "patches/expo-modules-core@55.0.25.patch",
-    "react-native-webview@13.16.0": "patches/react-native-webview@13.16.0.patch"
+    "react-native-webview@14.0.1": "patches/react-native-webview@14.0.1.patch"
   }
 }
