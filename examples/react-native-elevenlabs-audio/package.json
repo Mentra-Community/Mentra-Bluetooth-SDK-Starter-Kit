@@ -11,7 +11,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@mentra/bluetooth-sdk": "3.6.0-dev.1780",
+    "@mentra/bluetooth-sdk": "3.6.0-dev.1785",
     "expo": "~58.1.1",
     "expo-build-properties": "~58.0.12",
     "expo-dev-client": "~58.0.22",
