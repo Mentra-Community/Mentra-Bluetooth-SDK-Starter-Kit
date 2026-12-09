@@ -4,7 +4,7 @@
   "workspaces": {
     "": {
       "dependencies": {
-        "@mentra/bluetooth-sdk": "3.6.0-dev.1806",
+        "@mentra/bluetooth-sdk": "3.6.0-dev.1811",
         "expo": "~58.1.1",
         "expo-build-properties": "~58.0.12",
         "expo-dev-client": "~58.0.22",
@@ -274,9 +274,9 @@
 
     "@jridgewell/trace-mapping": ["@jridgewell/trace-mapping@0.3.31", "", { "dependencies": { "@jridgewell/resolve-uri": "^3.1.0", "@jridgewell/sourcemap-codec": "^1.4.14" } }, "sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw=="],
 
-    "@mentra/bluetooth-sdk": ["@mentra/bluetooth-sdk@3.6.0-dev.1806", "", { "dependencies": { "@mentra/cloud-protocol": "3.6.0-dev.1806" }, "peerDependencies": { "@expo/config-plugins": ">=8.0.0", "@types/react": ">=18.0.0", "expo": ">=49.0.0", "react": ">=18.0.0", "react-native": ">=0.72.0" } }, "sha512-oilPsZoLpp4Fwgq+EUgkse8mjOYNUNvndFLuZY/95AUKjy4Z71ze5iVRECWcS3KgUy1oN5S+y/M/CnOnde1Tog=="],
+    "@mentra/bluetooth-sdk": ["@mentra/bluetooth-sdk@3.6.0-dev.1811", "", { "dependencies": { "@mentra/cloud-protocol": "3.6.0-dev.1811" }, "peerDependencies": { "@expo/config-plugins": ">=8.0.0", "@types/react": ">=18.0.0", "expo": ">=49.0.0", "react": ">=18.0.0", "react-native": ">=0.72.0" } }, "sha512-4J7TpGqgKy4O9Kj0vKAigKbXFFh7GS2QAoLrxBH1r7DH66gdumvUXdczlE+5ro3+3pqUrnxqw9xJp9l/C4F9bA=="],
 
-    "@mentra/cloud-protocol": ["@mentra/cloud-protocol@3.6.0-dev.1806", "", { "dependencies": { "tldts": "7.4.19", "zod": "^3.24.1" } }, "sha512-sEesaavhjSteZADmlgebF71odqT9Ke4ylXI9yKOxcLAcsaydUW3B4P4dvpXCBNBhkckwNW2sQNk+Y3VfZyURaw=="],
+    "@mentra/cloud-protocol": ["@mentra/cloud-protocol@3.6.0-dev.1811", "", { "dependencies": { "tldts": "7.4.19", "zod": "^3.24.1" } }, "sha512-dUSo1pKXXgTg6hgZqdtag407Dng873inrkRQqza8SrOITexs2gUjCTXCJJITG4gobiT8J0YP5WNP4nb1HUIvMw=="],
 
     "@nodable/entities": ["@nodable/entities@3.1.0", "", {}, "sha512-LsS/DjHr+uDM647Gru/cA8+J3a3HfhttwCKLyuoyN7yXTFCxKBtSgMQBvrW9yNPa2/zDRUNuGPaH5QUFoa4arQ=="],
 
