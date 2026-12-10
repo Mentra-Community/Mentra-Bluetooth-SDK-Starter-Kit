@@ -2,7 +2,7 @@
 import PackageDescription
 
 // Uses the published Mentra Bluetooth SDK Swift package.
-let sdkVersion = "3.6.0-dev.1852"
+let sdkVersion = "3.6.0-dev.1854"
 
 let package = Package(
     name: "MentraMacExample",
