@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "kind": "mentra-bluetooth-starter-kit",
-  "releaseIdentity": "3.6.0-dev.2045",
+  "releaseIdentity": "3.6.0-dev.2046",
   "channel": "dev",
   "sourceRepository": "Mentra-Community/MentraOS",
-  "sourceCommit": "790d28e25aecdbd18e576f1352cb51871006a035",
+  "sourceCommit": "34dbc6e97d03fcbd3665ffb39a4a3fe500dbead8",
   "sourcePath": "examples/bluetooth",
   "releaseRecord": {
-    "url": "https://artifactscdn.mentraglass.com/Mentra-Community/MentraOS/releases/mentra-builds-v3.6.0/mentra-release-3.6.0-dev.2045.json",
-    "sha256": "13ec622b966c2dc270c8ac0a11617fb2040a915b9a7a2762f4a4b2312d7651e2"
+    "url": "https://artifactscdn.mentraglass.com/Mentra-Community/MentraOS/releases/mentra-builds-v3.6.0/mentra-release-3.6.0-dev.2046.json",
+    "sha256": "f7238a8518d36ad5de43db4a8f5c6e0d511e99c3a04d3ad15a6f7e29e9c600c4"
   },
   "otaManifest": {
-    "url": "https://artifactscdn.mentraglass.com/Mentra-Community/MentraOS/releases/mentra-builds-v3.6.0/mentra-ota-3.6.0-dev.2045.json",
-    "sha256": "6d70160a756cf4205fe7d1f8cea2ae4c8c26bf8b38bea6c6df7c59b2020eede3"
+    "url": "https://artifactscdn.mentraglass.com/Mentra-Community/MentraOS/releases/mentra-builds-v3.6.0/mentra-ota-3.6.0-dev.2046.json",
+    "sha256": "1b4cd7467ac7d7e1003540c79ba1c91352ff8c50865a8cf2a815e434cfbe504e"
   },
   "packages": {
     "npm": {
-      "@mentra/bluetooth-sdk": "3.6.0-dev.2045",
-      "@mentra/engine": "3.6.0-dev.2045"
+      "@mentra/bluetooth-sdk": "3.6.0-dev.2046",
+      "@mentra/engine": "3.6.0-dev.2046"
     },
     "maven": [
-      "com.mentraglass:bluetooth-sdk:3.6.0-dev.2045",
-      "com.mentraglass:lc3Lib:3.6.0-dev.2045"
+      "com.mentraglass:bluetooth-sdk:3.6.0-dev.2046",
+      "com.mentraglass:lc3Lib:3.6.0-dev.2046"
     ],
     "swiftPackage": {
       "url": "https://github.com/Mentra-Community/mentra-bluetooth-sdk-ios.git",
-      "exactVersion": "3.6.0-dev.2045"
+      "exactVersion": "3.6.0-dev.2046"
     }
   }
 }
