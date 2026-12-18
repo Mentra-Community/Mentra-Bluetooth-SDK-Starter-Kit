@@ -11,7 +11,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@mentra/bluetooth-sdk": "3.6.0-dev.2107",
+    "@mentra/bluetooth-sdk": "3.6.0-dev.2109",
     "expo": "~58.1.1",
     "expo-build-properties": "~58.0.12",
     "expo-dev-client": "~58.0.22",
@@ -24,6 +24,7 @@
     "typescript": "~6.0.3"
   },
   "patchedDependencies": {
-    "react-native-webview@14.0.1": "patches/react-native-webview@14.0.1.patch"
+    "react-native-webview@14.0.1": "patches/react-native-webview@14.0.1.patch",
+    "react-native@0.88.1": "patches/react-native@0.88.1.patch"
   }
 }

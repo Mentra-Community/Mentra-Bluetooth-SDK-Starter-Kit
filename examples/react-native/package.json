@@ -17,8 +17,8 @@
   "dependencies": {
     "@craftzdog/react-native-buffer": "^6.1.2",
     "@dr.pogodin/react-native-fs": "^2.37.0",
-    "@mentra/bluetooth-sdk": "3.6.0-dev.2107",
-    "@mentra/engine": "3.6.0-dev.2107",
+    "@mentra/bluetooth-sdk": "3.6.0-dev.2109",
+    "@mentra/engine": "3.6.0-dev.2109",
     "@mentra/react-native-barcode-scanner": "file:modules/mentra-barcode-scanner",
     "@mentra/react-native-video-stream-receiver": "file:modules/mentra-video-stream-receiver",
     "@react-native-community/netinfo": "12.0.1",
@@ -70,6 +70,7 @@
     "ws": "^8.20.1"
   },
   "patchedDependencies": {
-    "react-native-webview@14.0.1": "patches/react-native-webview@14.0.1.patch"
+    "react-native-webview@14.0.1": "patches/react-native-webview@14.0.1.patch",
+    "react-native@0.88.1": "patches/react-native@0.88.1.patch"
   }
 }
